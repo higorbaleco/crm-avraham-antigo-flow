@@ -63,6 +63,7 @@ export function CRMProvider({ children }: { children: React.ReactNode }) {
   return <CRMContext.Provider value={value}>{children}</CRMContext.Provider>
 }
 
+// eslint-disable-next-line react-refresh/only-export-components
 export function useCRM() {
   const context = useContext(CRMContext)
   if (!context) throw new Error('useCRM must be used inside CRMProvider')

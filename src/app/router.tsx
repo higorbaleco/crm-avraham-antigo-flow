@@ -1,4 +1,4 @@
-import { createBrowserRouter } from 'react-router-dom'
+import { createHashRouter } from 'react-router-dom'
 import { AppShell } from '../components/layout/app-shell'
 import { ActivitiesPage } from '../pages/activities-page'
 import { CadencesPage } from '../pages/cadences-page'
@@ -13,7 +13,7 @@ function wrap(element: React.ReactNode) {
   return <AppShell>{element}</AppShell>
 }
 
-export const router = createBrowserRouter([
+export const router = createHashRouter([
   { path: '/', element: wrap(<DashboardPage />) },
   { path: '/pipeline', element: wrap(<PipelinePage />) },
   { path: '/contatos', element: wrap(<ContactsPage />) },

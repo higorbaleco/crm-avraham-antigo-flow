@@ -17,6 +17,7 @@ export function GlobalFiltersProvider({ children }: { children: React.ReactNode 
   return <GlobalFiltersContext.Provider value={value}>{children}</GlobalFiltersContext.Provider>
 }
 
+// eslint-disable-next-line react-refresh/only-export-components
 export function useGlobalFilters() {
   const context = useContext(GlobalFiltersContext)
   if (!context) throw new Error('useGlobalFilters must be used inside GlobalFiltersProvider')
